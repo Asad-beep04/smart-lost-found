@@ -1,0 +1,5 @@
+# Uploaded photos are images only: never run scripts from this folder
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar|php\d|pl|py|cgi|sh|html?)$">
+  Require all denied
+</FilesMatch>

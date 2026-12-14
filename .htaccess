@@ -1,0 +1,13 @@
+# Apache settings (Hostinger, InfinityFree and most PHP hosts read this file)
+Options -Indexes
+DirectoryIndex index.php
+
+# Never serve secrets or the database file to the browser
+<FilesMatch "^(config\.php|config\.sample\.php|schema\.sql|README\.md|\.gitignore)$">
+  Require all denied
+</FilesMatch>
+
+# Redirect http:// to https:// once your SSL certificate is active (remove the # to turn on)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

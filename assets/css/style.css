@@ -1,0 +1,32 @@
+/* style.css — our colours and a few custom pieces on top of Bootstrap 5 */
+:root {
+  --navy: #14213D;
+  --accent: #F2A541;
+  --teal: #1F6F82;
+}
+body { background: #F7F6F2; }
+
+.bg-navy { background: var(--navy); }
+.bg-accent { background: var(--accent); }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover { background: #22345c; color: #fff; }
+.btn-accent { background: var(--accent); color: var(--navy); font-weight: 600; }
+.btn-accent:hover { background: #e4952c; color: var(--navy); }
+
+.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%); }
+
+.badge-lost { background: #F2A541; color: var(--navy); }
+.badge-found { background: #2E8B57; color: #fff; }
+
+.item-card { transition: transform .15s ease, box-shadow .15s ease; }
+.item-card:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(20, 33, 61, .15) !important; }
+.item-img { height: 180px; object-fit: cover; }
+.placeholder-img {
+  display: flex; align-items: center; justify-content: center;
+  background: #E9EEF2; color: #9AA7B8; font-size: 2.5rem; height: 180px;
+}
+
+.map { height: 280px; background: #E9EEF2; }
+
+.stat .stat-num { font-size: 2.2rem; font-weight: 700; color: var(--navy); }
+.stat-accent { border: 2px solid var(--accent); }
